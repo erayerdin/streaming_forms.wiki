@@ -1,4 +1,4 @@
- > ℹ️ You can see the full implementation of `StreamingWidget` [here](https://github.com/erayerdin/streaming_forms/blob/main/example/lib/presentation/individual_widgets.page.dart).
+ > ℹ️ You can see the full implementation of `StreamingSwitch` and more [here](https://github.com/erayerdin/streaming_forms/blob/main/example/lib/presentation/individual_widgets.page.dart).
 
 Let's make a switch widget that responds to the changes in real time using streams. In order to do this, we need `StreamingSwitch` and `StreamController`. `StreamController` is already in the built-in Dark SDK.
 
